@@ -1,12 +1,10 @@
-![Multilingual Phishing Detection](assets/header.svg)
-
 <div align="center">
 
 **Interpretable email analysis in English and Hindi.**
 
 Python · XGBoost · SHAP · SMOTE · pandas
 
-[Portfolio](https://harshil-prashant-shah.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshilpshah/) · [Explore the code](#repository-guide)
+[Explore the code](#repository-guide)
 
 </div>
 
@@ -62,12 +60,6 @@ A full held-out model evaluation is not yet established. Equivalent email bodies
 ## Research
 
 [Read the associated paper or manuscript](https://ieeexplore.ieee.org/document/11566454). This reference was supplied by the author; publisher or Drive access conditions may apply. The paper and this repository may represent different project stages.
-
-## About the author
-
-**Harshil Prashant Shah** · MS in Management Information Systems, Texas A&M University.
-
-[Portfolio](https://harshil-prashant-shah.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshilpshah/) · [GitHub](https://github.com/harshilshah250504)
 
 ## Data and reuse
 
