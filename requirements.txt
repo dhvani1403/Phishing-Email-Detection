@@ -3,10 +3,13 @@ pandas
 openpyxl
 scikit-learn
 imbalanced-learn
-xgboost
+# SHAP < 0.50 (the newest for Python 3.10) cannot read models from XGBoost >= 3.1.
+# On Python 3.12+, SHAP 0.52 works with current XGBoost.
+xgboost>=2.0
 shap
 matplotlib
 textblob
 python-whois
 python-dateutil
 jupyterlab
+pytest
